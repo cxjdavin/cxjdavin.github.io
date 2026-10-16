@@ -1,11 +1,44 @@
 [
   {
+    "title": "Online Allocation with Unknown Shared Supply",
+    "authors": "Tzeh Yuan Neoh, <b class='author-highlight'>Davin Choo</b>, Mengchu Yue, Milind Tambe",
+    "venue": "NeurIPS",
+    "year": "2026",
+    "tags": ["RT2", "RT3", "Decision making", "Public health"],
+    "links": [
+      {
+        "label": "Conference link",
+        "href": "https://neurips.cc/virtual/2026/loc/sydney/poster/151416"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/cxjdavin/online-allocation-with-unknown-shared-supply"
+      },
+      {
+        "label": "arXiv",
+        "href": "https://arxiv.org/abs/2605.07080"
+      }
+    ]
+  },
+  {
     "title": "Adaptive Multi-Round Allocation with Stochastic Arrivals",
     "authors": "Yuqi Pan, <b class='author-highlight'>Davin Choo</b>, Haichuan Wang, Milind Tambe, Alastair van Heerden, Cheryl Johnson",
     "venue": "ICML",
     "year": "2026",
     "tags": ["RT3", "Decision making", "Public health"],
     "links": [
+      {
+        "label": "Conference link",
+        "href": "https://icml.cc/virtual/2026/poster/65018"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/cxjdavin/Adaptive-Multi-Round-Allocation-with-Stochastic-Arrivals"
+      },
+      {
+        "label": "ICML",
+        "href": "https://proceedings.mlr.press/v306/pan26c.html"
+      },
       {
         "label": "arXiv",
         "href": "https://arxiv.org/abs/2605.12111"
@@ -20,6 +53,14 @@
     "tags": ["RT1", "RT2", "Social choice", "Query complexity"],
     "links": [
       {
+        "label": "Conference link",
+        "href": "https://icml.cc/virtual/2026/poster/62766"
+      },
+      {
+        "label": "ICML",
+        "href": "https://proceedings.mlr.press/v306/choo26b.html"
+      },
+      {
         "label": "arXiv",
         "href": "https://arxiv.org/abs/2604.17505"
       }
@@ -33,8 +74,50 @@
     "tags": ["RT1", "RT2", "Social choice", "Online"],
     "links": [
       {
+        "label": "Conference link",
+        "href": "https://icml.cc/virtual/2026/poster/66347"
+      },
+      {
+        "label": "ICML",
+        "href": "https://proceedings.mlr.press/v306/choo26a.html"
+      },
+      {
         "label": "arXiv",
         "href": "https://arxiv.org/abs/2508.03253"
+      }
+    ]
+  },
+  {
+    "title": "Optimizing Message-Driven Recruitment on Networks",
+    "authors": "Tzeh Yuan Neoh, <b class='author-highlight'>Davin Choo</b>, Milind Tambe",
+    "venue": "ICML; AI4GOOD Workshop",
+    "year": "2026",
+    "tags": ["RT1", "RT3", "Decision making", "Public health"],
+    "links": [
+      {
+        "label": "Workshop link",
+        "href": "https://icml.cc/virtual/2026/76951"
+      },
+      {
+        "label": "PDF",
+        "href": "https://openreview.net/pdf?id=PxjCUCSDI0"
+      }
+    ]
+  },
+  {
+    "title": "Balance Human Agency & AI Assistance in the Tussle for the ``Right'' to Choose, Own, Work, and Learn",
+    "authors": "Zi-Yu Khoo, Yuriel Ryan, Nicole H Oo, Hui En Pang, Eric J Orlowski, Hakim Norhashim, Ruth Wan Theng Chew, <b class='author-highlight'>Davin Choo</b>, Rachael Hwee Ling Sim, Simon Chesterman, Jungpil Hahn, Bryan Kian Hsiang Low",
+    "venue": "ICML; AI4GOOD Workshop",
+    "year": "2026",
+    "tags": ["Other"],
+    "links": [
+      {
+        "label": "Workshop link",
+        "href": "https://icml.cc/virtual/2026/76961"
+      },
+      {
+        "label": "SSRN",
+        "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6185399"
       }
     ]
   },
@@ -46,8 +129,33 @@
     "tags": ["RT3", "Decision making", "Public health"],
     "links": [
       {
+        "label": "IJCAI",
+        "href": "https://www.ijcai.org/proceedings/2026/806"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/akanga-harvard/policy-embedded-graph-expansion"
+      },
+      {
         "label": "arXiv",
         "href": "https://arxiv.org/abs/2601.16233"
+      }
+    ]
+  },
+  {
+    "title": "Network-Based Interventions for HIV Prevention via Cascade-Aware Suppression of Transmission",
+    "authors": "Akseli Kangaslahti, <b class='author-highlight'>Davin Choo</b>, Lingkai Kong, Milind Tambe, Alastair Van Heerden, Cheryl Johnson",
+    "venue": "IJCAI; Joint Workshop CAIPI and PRL",
+    "year": "2026",
+    "tags": ["RT3", "Decision making", "Public health"],
+    "links": [
+      {
+        "label": "Workshop link",
+        "href": "https://prl-theworkshop.github.io/caipi_prl2026-ijcai/"
+      },
+      {
+        "label": "arXiv",
+        "href": "https://arxiv.org/pdf/2605.20218"
       }
     ]
   },
@@ -71,6 +179,10 @@
     "year": "2026",
     "tags": ["RT2", "RT3", "Decision making", "Public health"],
     "links": [
+      {
+        "label": "AAAI",
+        "href": "https://ojs.aaai.org/index.php/AAAI/article/view/41171"
+      },
       {
         "label": "Code",
         "href": "https://github.com/yohayt/Optimizing-Health-Coverage-in-Ethiopia"
@@ -107,7 +219,7 @@
     "authors": "<b class='author-highlight'>Davin Choo</b>, Billy Jin, Yongho Shin",
     "venue": "NeurIPS",
     "year": "2025",
-    "tags": ["RT2", "Matching", "Online"],
+    "tags": ["RT1", "RT2", "Matching", "Online"],
     "links": [
       {
         "label": "Conference link",
@@ -209,7 +321,7 @@
     "authors": "<b class='author-highlight'>Davin Choo</b>, Themistoklis Gouleakis, Chun Kai Ling, Arnab Bhattacharyya",
     "venue": "ICML",
     "year": "2024",
-    "tags": ["RT2", "Matching", "Online"],
+    "tags": ["RT1", "RT2", "Matching", "Online"],
     "links": [
       {
         "label": "Conference link",
