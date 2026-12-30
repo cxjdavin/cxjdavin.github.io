@@ -205,6 +205,10 @@
         "href": "https://neurips.cc/virtual/2025/loc/san-diego/poster/116207"
       },
       {
+        "label": "NeurIPS",
+        "href": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/dc300c4d75b94b211b149ae4bcbbf2d2-Abstract-Conference.html"
+      },
+      {
         "label": "Code",
         "href": "https://github.com/cxjdavin/adaptive-frontier-exploration-on-graphs"
       },
@@ -226,6 +230,10 @@
         "href": "https://neurips.cc/virtual/2025/loc/san-diego/poster/117218"
       },
       {
+        "label": "NeurIPS",
+        "href": "https://papers.nips.cc/paper_files/paper/2025/hash/0b8705a611ed1ce19cdb759031078705-Abstract-Conference.html"
+      },
+      {
         "label": "arXiv",
         "href": "https://arxiv.org/abs/2505.19252"
       }
@@ -241,6 +249,10 @@
       {
         "label": "Conference link",
         "href": "https://neurips.cc/virtual/2025/loc/san-diego/poster/115918"
+      },
+      {
+        "label": "NeurIPS",
+        "href": "https://papers.nips.cc/paper_files/paper/2025/hash/605e59e78284907aa4fce5280838def3-Abstract-Conference.html"
       },
       {
         "label": "arXiv",
@@ -260,6 +272,10 @@
         "href": "https://neurips.cc/virtual/2025/loc/san-diego/poster/116544"
       },
       {
+        "label": "NeurIPS",
+        "href": "https://papers.nips.cc/paper_files/paper/2025/hash/e7405eab5e8104bffb23f6fe80cc6f32-Abstract-Conference.html"
+      },
+      {
         "label": "arXiv",
         "href": "https://arxiv.org/abs/2511.10366"
       }
@@ -275,6 +291,10 @@
       {
         "label": "Conference link",
         "href": "https://icml.cc/virtual/2025/poster/46687"
+      },
+      {
+        "label": "ICML",
+        "href": "https://proceedings.mlr.press/v267/bhattacharyya25a.html"
       },
       {
         "label": "arXiv",
